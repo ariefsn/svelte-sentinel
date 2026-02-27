@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f0f1a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a0f2e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff3e00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff8c42;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="svelte" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff3e00;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#ff3e00;stop-opacity:0.02" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glow-strong">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="viewport-clip">
+      <rect x="700" y="100" width="380" height="430" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Subtle grid -->
+  <g opacity="0.04" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="105" x2="1200" y2="105"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="0" y1="420" x2="1200" y2="420"/>
+    <line x1="0" y1="525" x2="1200" y2="525"/>
+    <line x1="150" y1="0" x2="150" y2="630"/>
+    <line x1="300" y1="0" x2="300" y2="630"/>
+    <line x1="450" y1="0" x2="450" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="750" y1="0" x2="750" y2="630"/>
+    <line x1="900" y1="0" x2="900" y2="630"/>
+    <line x1="1050" y1="0" x2="1050" y2="630"/>
+  </g>
+
+  <!-- Accent glow circle (left) -->
+  <circle cx="200" cy="315" r="280" fill="url(#svelte)" opacity="0.6"/>
+
+  <!-- Left side: text content -->
+  <!-- Package name -->
+  <text x="80" y="200" font-family="ui-monospace, 'Cascadia Code', monospace" font-size="18" fill="#ff8c42" opacity="0.8" letter-spacing="2">@ariefsn /</text>
+  <text x="80" y="270" font-family="ui-monospace, 'Cascadia Code', monospace" font-size="64" font-weight="700" fill="#ffffff" filter="url(#glow)">svelte-</text>
+  <text x="80" y="345" font-family="ui-monospace, 'Cascadia Code', monospace" font-size="64" font-weight="700" fill="url(#accent)" filter="url(#glow)">sentinel</text>
+
+  <!-- Tagline -->
+  <text x="82" y="395" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" fill="#a0a0c0">Declarative viewport detection for Svelte 5</text>
+
+  <!-- Feature pills -->
+  <rect x="82" y="430" width="160" height="34" rx="17" fill="#ff3e00" fill-opacity="0.15" stroke="#ff3e00" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="162" y="452" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#ff8c42" text-anchor="middle">Svelte 5 Runes</text>
+
+  <rect x="256" y="430" width="110" height="34" rx="17" fill="#7c3aed" fill-opacity="0.15" stroke="#7c3aed" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="311" y="452" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#a78bfa" text-anchor="middle">TypeScript</text>
+
+  <rect x="380" y="430" width="146" height="34" rx="17" fill="#0ea5e9" fill-opacity="0.15" stroke="#0ea5e9" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="453" y="452" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#38bdf8" text-anchor="middle">Zero Dependencies</text>
+
+  <!-- Divider line (Svelte orange) -->
+  <rect x="82" y="490" width="500" height="3" rx="2" fill="url(#accent)" opacity="0.5"/>
+
+  <!-- Bottom tagline -->
+  <text x="82" y="530" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" fill="#606080">IntersectionObserver API · Callbacks · Bindable State · Snippets</text>
+
+  <!-- Right side: viewport illustration -->
+  <!-- Browser chrome -->
+  <rect x="700" y="100" width="380" height="430" rx="16" fill="#12121f" stroke="#2a2a40" stroke-width="1.5"/>
+  <!-- Browser top bar -->
+  <rect x="700" y="100" width="380" height="44" rx="16" fill="#1a1a2e"/>
+  <rect x="700" y="126" width="380" height="18" fill="#1a1a2e"/>
+  <!-- Browser dots -->
+  <circle cx="728" cy="122" r="6" fill="#ff5f57"/>
+  <circle cx="748" cy="122" r="6" fill="#febc2e"/>
+  <circle cx="768" cy="122" r="6" fill="#28c840"/>
+  <!-- URL bar -->
+  <rect x="790" y="112" width="270" height="20" rx="10" fill="#0f0f1a"/>
+  <text x="925" y="126" font-family="ui-monospace, monospace" font-size="11" fill="#606080" text-anchor="middle">localhost:5173</text>
+
+  <!-- Viewport scroll area -->
+  <rect x="716" y="155" width="348" height="360" rx="4" fill="#0d0d1a" clip-path="url(#viewport-clip)"/>
+
+  <!-- Scrollbar -->
+  <rect x="1053" y="155" width="6" height="360" rx="3" fill="#1e1e30"/>
+  <rect x="1053" y="185" width="6" height="80" rx="3" fill="#ff3e00" opacity="0.5"/>
+
+  <!-- Cards in the scroll area -->
+  <!-- Card 1 - visible, highlighted -->
+  <rect x="730" y="168" width="310" height="80" rx="10" fill="#1a1a2e" stroke="#ff3e00" stroke-width="1.5" stroke-opacity="0.7"/>
+  <circle cx="758" cy="195" r="10" fill="#ff3e00" fill-opacity="0.2"/>
+  <circle cx="758" cy="195" r="5" fill="#ff3e00"/>
+  <rect x="778" y="185" width="120" height="10" rx="5" fill="#2a2a40"/>
+  <rect x="778" y="203" width="200" height="8" rx="4" fill="#1e1e30"/>
+  <rect x="778" y="218" width="160" height="8" rx="4" fill="#1e1e30"/>
+  <!-- "IN VIEW" badge -->
+  <rect x="980" y="172" width="52" height="20" rx="10" fill="#ff3e00" fill-opacity="0.2" stroke="#ff3e00" stroke-width="1" stroke-opacity="0.6"/>
+  <text x="1006" y="186" font-family="-apple-system, sans-serif" font-size="9" fill="#ff8c42" text-anchor="middle" font-weight="600">IN VIEW</text>
+
+  <!-- Card 2 - partially visible -->
+  <rect x="730" y="264" width="310" height="80" rx="10" fill="#1a1a2e" stroke="#ff3e00" stroke-width="1.5" stroke-opacity="0.4"/>
+  <circle cx="758" cy="291" r="10" fill="#ff3e00" fill-opacity="0.1"/>
+  <circle cx="758" cy="291" r="5" fill="#ff3e00" fill-opacity="0.5"/>
+  <rect x="778" y="281" width="120" height="10" rx="5" fill="#2a2a40"/>
+  <rect x="778" y="299" width="200" height="8" rx="4" fill="#1e1e30"/>
+  <rect x="778" y="314" width="160" height="8" rx="4" fill="#1e1e30"/>
+  <rect x="980" y="268" width="52" height="20" rx="10" fill="#ff3e00" fill-opacity="0.2" stroke="#ff3e00" stroke-width="1" stroke-opacity="0.4"/>
+  <text x="1006" y="282" font-family="-apple-system, sans-serif" font-size="9" fill="#ff8c42" text-anchor="middle" font-weight="600">IN VIEW</text>
+
+  <!-- Card 3 - not yet visible / dimmed -->
+  <rect x="730" y="360" width="310" height="80" rx="10" fill="#141421" stroke="#2a2a40" stroke-width="1.5"/>
+  <circle cx="758" cy="387" r="10" fill="#1e1e30"/>
+  <circle cx="758" cy="387" r="5" fill="#2a2a40"/>
+  <rect x="778" y="377" width="120" height="10" rx="5" fill="#1e1e30"/>
+  <rect x="778" y="395" width="200" height="8" rx="4" fill="#161622"/>
+  <rect x="778" y="410" width="160" height="8" rx="4" fill="#161622"/>
+  <rect x="980" y="364" width="64" height="20" rx="10" fill="#1e1e30" stroke="#2a2a40" stroke-width="1"/>
+  <text x="1012" y="378" font-family="-apple-system, sans-serif" font-size="9" fill="#404060" text-anchor="middle" font-weight="600">HIDDEN</text>
+
+  <!-- Card 4 - below fold -->
+  <rect x="730" y="456" width="310" height="80" rx="10" fill="#141421" stroke="#1e1e30" stroke-width="1.5"/>
+  <circle cx="758" cy="483" r="10" fill="#1e1e30"/>
+  <circle cx="758" cy="483" r="5" fill="#1e1e30"/>
+  <rect x="778" y="473" width="120" height="10" rx="5" fill="#161622"/>
+  <rect x="778" y="491" width="200" height="8" rx="4" fill="#141420"/>
+  <rect x="778" y="506" width="160" height="8" rx="4" fill="#141420"/>
+
+  <!-- Viewport boundary indicator (dashed line) -->
+  <line x1="700" y1="460" x2="1080" y2="460" stroke="#ff3e00" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.5"/>
+  <text x="1068" y="455" font-family="-apple-system, sans-serif" font-size="10" fill="#ff8c42" text-anchor="end" opacity="0.7">viewport edge</text>
+
+  <!-- Svelte logo (simplified flame) -->
+  <g transform="translate(1110, 540) scale(0.7)" opacity="0.3">
+    <path d="M40 0 C60 0 70 20 55 35 L25 65 C10 80 -10 70 5 50 L20 30 C30 15 40 0 40 0Z" fill="#ff3e00"/>
+    <path d="M20 15 C35 15 45 30 35 45 L15 70 C5 85 -10 75 0 60 L10 40 C15 25 20 15 20 15Z" fill="#ff8c42" opacity="0.7"/>
+  </g>
+</svg>
